@@ -1,0 +1,59 @@
+/* Floodlight Five — page chrome: dark stadium frame, neon scoreboard. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04060f; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e2e8f0;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+#frame { width: 1280px; max-width: 100%; }
+#scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: linear-gradient(180deg, #101a38, #0a1128);
+  border: 1px solid #26356b;
+  border-bottom: none;
+  border-radius: 12px 12px 0 0;
+  padding: 8px 18px;
+}
+.team { font-weight: 800; letter-spacing: 0.06em; font-size: 19px; display: flex; align-items: center; gap: 9px; }
+.team.home { color: #67e8f9; }
+.team.away { color: #f9a8d4; }
+.dot { width: 13px; height: 13px; border-radius: 50%; display: inline-block; }
+.home-dot { background: #22d3ee; box-shadow: 0 0 9px #22d3ee; }
+.away-dot { background: #f471b5; box-shadow: 0 0 9px #f471b5; }
+.score { font-size: 32px; font-weight: 900; color: #f8fafc; }
+.score .colon { margin: 0 7px; color: #fbbf24; }
+.clockbox { text-align: center; }
+#clock { font-size: 24px; font-weight: 800; color: #fbbf24; font-variant-numeric: tabular-nums; }
+#phase-label { display: block; font-size: 10.5px; letter-spacing: 0.22em; color: #94a3b8; margin-top: 1px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #070d1f;
+  border: 1px solid #26356b;
+}
+#hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #0a1128;
+  border: 1px solid #26356b;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  padding: 8px 18px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+.stamina { display: flex; align-items: center; gap: 9px; }
+.stamina label { font-size: 11px; letter-spacing: 0.18em; }
+.stamina .bar { width: 130px; height: 9px; background: #1e293b; border-radius: 5px; overflow: hidden; }
+#stamina-fill { height: 100%; width: 100%; background: linear-gradient(90deg, #22c55e, #4ade80); transition: width 0.15s linear; }
+#message { color: #fbbf24; font-weight: 600; }
+.keys { letter-spacing: 0.02em; }

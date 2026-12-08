@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floodlight Five — Neon Night League</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="frame">
+    <header id="scoreboard">
+      <div class="team home"><span class="dot home-dot"></span>CYAN COMETS</div>
+      <div class="score"><span id="home-score">0</span><span class="colon">:</span><span id="away-score">0</span></div>
+      <div class="clockbox"><span id="clock">00:00</span><span id="phase-label">NEON NIGHT LEAGUE</span></div>
+      <div class="team away">MAGENTA METEORS<span class="dot away-dot"></span></div>
+    </header>
+    <canvas id="stage" width="1280" height="800"></canvas>
+    <footer id="hud">
+      <div class="stamina"><label>SPRINT</label><div class="bar"><div id="stamina-fill"></div></div></div>
+      <div id="message"></div>
+      <div class="keys">WASD move · mouse aim · J pass / tackle · hold K shoot · Shift sprint · P pause</div>
+    </footer>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
